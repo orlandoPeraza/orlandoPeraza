@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi, I'm Orlando Peraza 👋
 
-<!--
-**orlandoPeraza/orlandoPeraza** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Full-Stack .NET & React Developer**  
+Berlin, Germany
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌟 Featured Project
+
+[**Reactivities**](https://github.com/orlandoPeraza/Reactivities)  
+A full-stack social event platform with .NET 8 backend and React frontend:
+- Event CRUD operations, join/leave activities
+- User profiles with photo upload
+- JWT authentication, Optimistic UI updates
+
+---
+
+## 🛠 Tech Stack
+
+**Backend:** .NET 8, ASP.NET Core, Entity Framework, CQRS, MediatR, AutoMapper  
+**Frontend:** React, TypeScript, Material-UI, React Query, React Router  
+
+---
+
+## 📫 Contact
+
+- Email: orlando.peraza@example.com  
+- LinkedIn: [linkedin.com/in/orlando-javier-peraza](www.linkedin.com/in/orlando-javier-peraza-5b059a168)
+
+---
+
+## 🔮 Future Improvements
+
+- Paging, Sorting, and Filtering for activities  
+- Real-time Chat with SignalR  
+- Deployment to Microsoft Azure  
